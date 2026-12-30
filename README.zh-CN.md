@@ -57,7 +57,7 @@
 ### 安装
 
 ```bash
-git clone <你的仓库地址> pstack-agy
+git clone https://github.com/LeoLin4258/pstack-agy.git
 cd pstack-agy
 ./scripts/install.sh
 ```

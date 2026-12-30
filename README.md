@@ -74,7 +74,7 @@ Want zero always-on rules and pure on-demand skills? Delete `rules/AGENTS.md` fr
 ### Option 1: Install Script (macOS / Linux)
 
 ```bash
-git clone <your-repo-url> pstack-agy
+git clone https://github.com/LeoLin4258/pstack-agy.git
 cd pstack-agy
 ./scripts/install.sh
 ```
