@@ -1,0 +1,17 @@
+{
+  "name": "pstack-agy",
+  "displayName": "pstack for Antigravity",
+  "version": "0.1.0",
+  "description": "Rigorous, evidence-first engineering workflows adapted from Lauren Tan's pstack for Antigravity — adversarial review, parallel arena bakeoffs, blast-radius proofs, and anti-slop discipline.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Community Port (Original pstack by Lauren Tan / poteto)",
+    "url": "https://github.com/cursor/plugins/tree/main/pstack"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/pstack",
+  "suggestedPrompts": [
+    "Use rigor to reproduce, root-cause, and fix this bug with runtime proof",
+    "Interrogate my current git diff and report only run-proven failures",
+    "Throw this architectural redesign into the arena and synthesize the best solution"
+  ]
+}
